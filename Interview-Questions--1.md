@@ -1,4 +1,8 @@
-###  1) What is a parameterized pipe?
+### Angular js is angular1.0.  
+### Angular 2+ is , we are using angular 6
+
+
+###  What is a parameterized pipe?
 ### Answer
 A pipe can accept any number of optional parameters to fine-tune its output. The parameterized pipe can be created by declaring the pipe name with a colon ( : ) and then the parameter value. If the pipe accepts multiple parameters, separate the values with colons. Let's take a birthday example with a particular format(dd/mm/yyyy):
 import { Component } from '@angular/core';

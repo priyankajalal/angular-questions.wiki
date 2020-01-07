@@ -6,7 +6,9 @@
 
 
 
-
+## ### Directives 
+### 1) Attribute
+### 2) Structural
 ng generate directive highlight
 <p appHighlight:blue>Highlight me!</p>
 

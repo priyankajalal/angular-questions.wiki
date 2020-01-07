@@ -1,5 +1,8 @@
 ### Angular js is angular1.0.  
+
+***
 ### Angular 2+ is , we are using angular 6
+***
 
 
 ###  What is a parameterized pipe?

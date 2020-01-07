@@ -10,3 +10,6 @@ import { Component } from '@angular/core';
     export class BirthdayComponent {
       birthday = new Date(1987, 6, 18);
     }
+
+How do you chain pipes?
+You can chain pipes together in potentially useful combinations as per the needs. Let's take a birthday property which uses date pipe(along with parameter) and uppercase pipes as below

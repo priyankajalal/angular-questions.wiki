@@ -1,1 +1,2 @@
-Welcome to the angular-questions wiki!
+ng new Dummy
+ng serve

@@ -11,5 +11,18 @@ import { Component } from '@angular/core';
       birthday = new Date(1987, 6, 18);
     }
 
-How do you chain pipes?
+### How do you chain pipes?
 You can chain pipes together in potentially useful combinations as per the needs. Let's take a birthday property which uses date pipe(along with parameter) and uppercase pipes as below
+
+### How to create custom pipes?
+
+You can create custom reusable pipes for the transformation of existing value. For example, let us create a custom pipe for finding file size based on an extension,
+import { Pipe, PipeTransform } from '@angular/core';
+
+@Pipe({name: 'customFileSizePipe'})
+export class FileSizePipe implements PipeTransform {
+  transform(size: number, extension: string = 'MB'): string {
+    return (size / (1024 * 1024)).toFixed(2) + extension;
+  }
+}
+

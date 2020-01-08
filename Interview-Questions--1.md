@@ -54,3 +54,7 @@ export class FileSizePipe implements PipeTransform {
 ### String Interpolation in type script
 `The size is ${ value }`
 
+### Shared Modules
+https://medium.com/frontend-fun/angular-4-shared-modules-18ac50f24852
+
+

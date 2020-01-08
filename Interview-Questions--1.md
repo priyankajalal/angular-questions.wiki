@@ -51,3 +51,6 @@ export class FileSizePipe implements PipeTransform {
   }
 }
 
+### String Interpolation in type script
+`The size is ${ value }`
+

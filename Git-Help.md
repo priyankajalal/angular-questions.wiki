@@ -1,10 +1,13 @@
-* 1. 1. git init
-* 1. 1. git add src
-* 1. 1. git commit -m "added src"
+### First time creation
+*  git init
+*  git add src
+*  git commit -m "added src"
 
-* 1. 1. git remote add origin https://github.com/priyankajalal/angular-questions/
+*  git remote add origin https://github.com/priyankajalal/angular-questions/
 
-* 1. 1. git push origin
+*  git push origin
+
+### Daily work
 
 * git pull
 * git add xyz

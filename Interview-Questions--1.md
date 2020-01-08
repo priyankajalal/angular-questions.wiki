@@ -51,10 +51,17 @@ export class FileSizePipe implements PipeTransform {
   }
 }
 
+### Angular Interpolation 
+Angular interpolation is used display a component property in the respective view template with double curly braces syntax. We can display all kind of properties data into view e.g. string, number, date, arrays, list or map.
+
+Data binding consist of one way data binding and two way data binding. Interpolation is used for one way data binding. Interpolation moves data in one direction from our components to HTML elements.
+https://howtodoinjava.com/angular/angular-interpolation/
+
 ### String Interpolation in type script
 `The size is ${ value }`
 
 ### Shared Modules
 https://medium.com/frontend-fun/angular-4-shared-modules-18ac50f24852
+
 
 

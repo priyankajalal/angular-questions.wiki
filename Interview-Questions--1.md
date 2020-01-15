@@ -1,3 +1,26 @@
+### JIT and AOT 
+Dev / Debugging ---> JIT . (ng serve)
+prod ----> AOT . (ng build --prod)
+
+JIT - Compile TypeScript just in time for executing it.
+
+Compiled in the browser.
+Each file compiled separately.
+No need to build after changing your code and before reloading the browser page.
+Suitable for local development.
+AOT - Compile TypeScript during build phase.
+
+Compiled by the machine itself, via the command line (Faster).
+All code compiled together, inlining HTML/CSS in the scripts.
+No need to deploy the compiler (Half of Angular size).
+More secure, original source not disclosed.
+Suitable for production builds.
+
+An Angular application consists mainly of components and their HTML templates. Because the components and templates provided by Angular cannot be understood by the browser directly, Angular applications require a compilation process before they can run in a browser.
+
+The Angular Ahead-of-Time (AOT) compiler converts your Angular HTML and TypeScript code into efficient JavaScript code during the build phase before the browser downloads and runs that code. Compiling your application during the build process provides a faster rendering in the browser.
+https://angular.io/guide/aot-compiler
+
 ### Angular js is angular1.0.  
 
 ***

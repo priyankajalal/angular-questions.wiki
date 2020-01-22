@@ -7,3 +7,5 @@ https://medium.com/@adrianfaciu/creating-structural-directives-in-angular-ff1721
 * ViewContainerRef 
 * Renderer
 * HostListener
+* ViewChild
+* ViewChildren
